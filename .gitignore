@@ -1,0 +1,10 @@
+# Keep the public release repo minimal.
+gw-orgchart-*.json
+gw-orgchart-*.csv
+*.log
+.env
+.env.*
+node_modules/
+target/
+dist/
+build/
