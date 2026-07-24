@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         LIMS Org Highlight (Bundled Org Map)
+// @name         LIMS Org Highlight (1/2 · Highlight Engine)
 // @namespace    macrogen.lims.org.highlight
-// @version      0.4.13-gf
+// @version      0.4.14-gf
 // @description  Highlight Processing Dept. rows based on bundled org mapping with optional JSON/DB import
 // @match        https://lims3.macrogen.com/*
 // @grant        GM_setValue
@@ -22,7 +22,7 @@
   const ORG_MAP_VERSION_KEY = "orgMapVersion";
   const ORG_MAP_SOURCE_KEY = "orgMapSource";
   const ORG_MAP_VERSION = 4;
-  const SCRIPT_VERSION = "0.4.13-gf";
+  const SCRIPT_VERSION = "0.4.14-gf";
   const SALES_IDS_KEY = "salesLoginIds";
   const SALES_IDS_TIME_KEY = "salesLoginIdsUpdatedAt";
   const SALES_NAMES_KEY = "salesNames";

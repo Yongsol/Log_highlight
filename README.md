@@ -12,7 +12,7 @@ Use the raw GitHub URL for this file when configuring Greasy Fork sync/webhook.
 
 ## Release
 
-- Version: 0.4.13-gf
+- Version: 0.4.14-gf
 - Name mappings: 673
 - Login ID mappings: 0
 - Email mappings: 0
